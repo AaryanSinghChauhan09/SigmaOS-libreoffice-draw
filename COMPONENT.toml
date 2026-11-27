@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-libreoffice-draw"
+version = "0.1.0"
+category = "libreoffice"
+description = "LibreOffice Draw vector diagram integration for SigmaOS"
