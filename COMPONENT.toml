@@ -3,3 +3,9 @@ name = "SigmaOS-libreoffice-draw"
 version = "0.1.0"
 category = "libreoffice"
 description = "LibreOffice Draw vector diagram integration for SigmaOS"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-office"
+date = "2026-12-07"
+note = "Identical ComponentEntry/ComponentRegistry template stub consolidated into SigmaOS-office (working implementation); repo archived (reversible via unarchive)."
