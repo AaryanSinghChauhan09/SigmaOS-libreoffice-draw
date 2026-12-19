@@ -1,6 +1,6 @@
 ---
 name: sigmaos-libreoffice-draw-maintenance
-description: Maintain SigmaOS-libreoffice-draw (system): LibreOffice Draw vector diagram integration for SigmaOS
+description: "Maintain SigmaOS-libreoffice-draw (system): LibreOffice Draw vector diagram integration for SigmaOS"
 ---
 
 # SigmaOS-libreoffice-draw Maintenance & Parity Skill
