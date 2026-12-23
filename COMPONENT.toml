@@ -3,6 +3,7 @@ name = "SigmaOS-libreoffice-draw"
 version = "0.1.0"
 category = "libreoffice"
 description = "LibreOffice Draw vector diagram integration for SigmaOS"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
